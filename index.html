@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlturaCowork</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <style type="text/tailwindcss">
+
+        @theme {
+        --color-fondo:#0F1720;
+        --color-surface:#1A2535;
+        --color-footer:#131D2A;
+        --color-accent:#FFB347;
+        --color-text:#FFFFFF;
+        --color-muted:#94A3B8;
+        --color-on-accent:#0F1720;
+        --color-error:#FF6B6B;
+        --text-monserrat: 'Montserrat';
+      }
+
+        </style>
+</head>
+
+<body class="bg-fondo">
+    <nav class="flex items-center justify-between h-10 p-5 bg-surface">
+        <h2 class="text-xs text-accent font-bold uppercase">AlturaCowork</h2>
+        <div class="flex gap-2 text-accent text-xs">
+            <a href="">Inicio</a>
+            <a href="">Nosotros</a>
+            <a href="">Espacios</a>
+            <a href="">Preguntas</a>
+            <a href="">Opiniones</a>
+            <a href="">precios</a>
+        </div>
+    </nav>
+    <section class="p-10">
+        <h1 id="#home" class="text-accent text-2xl font-semibold uppercase">Espacios que impulsan <span
+                class="text-text">tu forma de
+                trabajar</span></h1>
+        <p class="text-text mt-2">scritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca
+            sin preocuparse por nada más.</p>
+
+        <form action="" class="">
+            <div class="flex flex-col">
+                <label for="" class="text-text mt-2">Email
+                </label>
+                <input type="mail" class="bg-text w-70 rounded-md">
+            </div>
+            <button class="bg-accent text-on-accent px-4 py-1 rounded-xl mt-1">Revervar vistia</button>
+        </form>
+    </section>
+    <section id="#about" class="p-10">
+        <h2 class="text-accent text-xl font-semibold uppercase">Un lugar pensado para concentrarte y conectar</h2>
+        <p class="text-text text-md mt-2">Tnemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra,
+            café de
+            origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto.</p>
+        <a href="#spaces" class="text-text">Ver Espacios</a>
+    </section>
+    <section id="#spaces" class="flex p-10">
+
+        <div class="flex-1/2">
+           <h2 class="text-accent text-xl font-semibold uppercase">Planes para cada etapa de tu equipo</h2>
+        <p class="text-text mt-2">Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.</p> 
+        </div>
+        
+        <ul class="flex flex-col flex-1/2 text-text">
+            <div class="bg-surface rounded-lg p-3">
+              <li class="font-semibold">Escritoeio flexible</li>  
+              <p class="text-xs text-slate-500">Elige cualquier puesto libre y trabaja el dia que quieras</p>
+            </div>
+            <div class="bg-surface rounded-lg p-3 mt-2">
+                <li class="font-bold">Oficina Privada</li>
+                <p class="text-xs text-slate-500">
+                    Un espacio cerrado para tu equipo, con llave y moviliario Incluidos
+                </p>
+            </div>
+            <div class="bg-surface rounded-lg p-3 mt-2">
+                <li class="font-bold">Salas de reunion</li>
+                <p class="text-xs text-slate-500">Reservados por horas, con pantalla y videollamadas listas</p>
+            </div>
+        </ul>
+    </section>
+    <section id="#faq" class="grid grid-cols-2 gap-2 p-10">
+        
+            <div>
+                <h2 class="text-accent text-lg mt-2 font-semibold uppercase">Preguntas frecuentes</h2>
+              <details class="py-3 border-b border-slate-500">
+            <summary class="text-text">¿Puedo visitar antes de pagar? </summary>
+            <p>Sí. Reserva una visita gratis y trabaja un día completo
+                con nosotros.</p>
+        </details>
+        <details class="py-3 border-b border-slate-500">
+            <summary class="text-text">¿Puedo cambiar de plan? </summary>
+            <p>Claro. Puedes subir o bajar de plan cada mes sin penalidad.</p>
+        </details>
+        <details class="py-3 border-b border-slate-500">
+            <summary class="text-text">¿Qué incluye la membresía? </summary>
+            <p>Internet, café, impresión básica, lockers y acceso a
+                eventos de la comunidad.</p>
+        </details>   
+            </div>
+
+           <div class="flex-1">
+            <h2 class="text-text font-semibold">Quieres conocer altura?</h2>
+            <p class="text-xs text-slate-500">Suscribase a nuestro boletin y recibe eventos, promociones y novedades de la comunidad.</p>
+            <input placeholder="tucorreo@mail.com" type="mail" class="border border-slate-500 rounded-lg mt-2 placeholder-slate-500"><span class="ml-4"><button class="bg-accent rounded-lg px-4 text-surface">Suscribirme</button></span>
+        </div>      
+                        
+    </section>
+    <section id="#testimonials" class="p-10">
+        <span class="text-accent font-bold text-xs bg-[#FFB347]/50 px-2 rounded-xl">Opiniones</span>
+        <h2 class="text-text text-xl font-semibold">Lo que dice nuestra comunidad</h2>
+        <div class="grid grid-cols-3 gap-4 mt-2">
+            <article class="bg-accent rounded-md p-3">
+                <div class="flex gap-2">
+                    <span
+                        class="flex items-center justify-center w-10 h-10 bg-surface rounded-full shrink-0 text-accent">LM</span>
+                    <div>
+                        <h3 class="text-xs font-bold text-surface">Laura Mejia</h3>
+                        <p class="text-xs">Diseñadora freelance</p>
+                    </div>
+                </div>
+
+                <p class="text-xs mt-2">Desde que trabajo en Altura soy el doble de
+                    productiva. Y el café es buenísimo.</p>
+            </article>
+            <article class="bg-surface rounded-md p-3">
+                <div class="flex gap-2">
+                    <span
+                        class="flex items-center justify-center w-10 h-10 bg-accent rounded-full shrink-0 text-surface font-bold">LM</span>
+                    <div>
+                        <h3 class="text-xs font-bold text-text">Andres Cardona</h3>
+                        <p class="text-xs text-text">CEO de una startup</p>
+                    </div>
+                </div>
+
+                <p class="text-xs mt-2 text-text">Pasamos de tres a doce personas sin cambiar de
+                    oficina. Crecieron con nosotros.</p>
+            </article>
+            <article class="bg-surface rounded-md p-3">
+                <div class="flex gap-2">
+                    <span
+                        class="flex items-center justify-center w-10 h-10 bg-accent rounded-full shrink-0 text-surface font-bold">LM</span>
+                    <div>
+                        <h3 class="text-xs font-bold text-text">Sofia Rendon</h3>
+                        <p class="text-xs text-text">Desarrolladora remota</p>
+                    </div>
+                </div>
+
+                <p class="text-xs mt-2 text-text">Encontré una comunidad increíble. Ya no
+                    trabajo sola desde la casa.</p>
+            </article>
+        </div>
+    </section>
+    <section id="">
+        <div class="flex flex-col items-center justify-center">
+            <span class="text-accent font-bold text-xs bg-[#FFB347]/50 px-2 rounded-xl">Prices</span>
+            <h2 class="text-xl font-semibold text-text">Elige el plan que mejor se ajusta a ti</h2>            
+        </div>
+        <div class="grid grid-cols-3 gap-5 p-10">
+            <article class="bg-surface rounded-lg p-3">
+                <span class="text-text font-bold mb-2 px-3">Flexible</span>
+                <p class="text-text font-semibold mb-2 px-3">$350.000 <span class="text-xs">COP/mes</span></p>
+                <ul class="p-3">
+                    <li class="text-xs text-slate-500">10 dias al mes</li>
+                    <li class="text-xs text-slate-500">Internet y cafe Incluidos</li>
+                    <li class="text-xs text-slate-500">Acceso a las 3 sedes</li>
+                </ul>
+                <button class="border boder-accent rounded-full px-4 text-accent mt-2">Quiero este plan</button>
+            </article>
+            <article class="bg-accent rounded-lg p-3 scale-110">
+                <span class="text-surface font-bold mb-2 px-3">Flexible</span>
+                <p class="text-surface font-semibold mb-2 px-3">$350.000 <span class="text-xs">COP/mes</span></p>
+                <ul class="p-3 text-surface">
+                    <li class="text-xs">10 dias al mes</li>
+                    <li class="text-xs">Internet y cafe Incluidos</li>
+                    <li class="text-xs">Acceso a las 3 sedes</li>
+                </ul>
+                <button class="border border-surface rounded-full px-4 text-surface mt-2">Quiero este plan</button>
+            </article>
+            <article class="bg-surface rounded-lg p-3">
+                <span class="text-text font-bold mb-2 px-3">Flexible</span>
+                <p class="text-text font-semibold mb-2 px-3">$350.000 <span class="text-xs">COP/mes</span></p>
+                <ul class="p-3">
+                    <li class="text-xs text-slate-500">10 dias al mes</li>
+                    <li class="text-xs text-slate-500">Internet y cafe Incluidos</li>
+                    <li class="text-xs text-slate-500">Acceso a las 3 sedes</li>
+                </ul>
+                <button class="border boder-accent rounded-full px-4 text-accent mt-2">Quiero este plan</button>
+            </article>
+        </div>
+    </section>
+    <footer class="flex items-center justify-between h-10 bg-surface text-slate-500">
+        <p>© 2026 Altura Cowork. Todos los derechos reservados.</p>
+        <ul class="flex gap-2">
+            <a href="">Nosotros</a>
+            <a href="">Espacios</a>
+            <a href="">Opiniones</a>
+            <a href="">Volver arriba</a>
+        </ul>
+    </footer>
+</body>
+
+</html>
